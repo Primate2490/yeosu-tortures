@@ -1,6 +1,2 @@
-## A Self-Help and Anti-Torture Guide for Detained Asylum Seekers from Russia and for Those Who Cannot or Will Not Be Deported
+I was arbitrarily arrested by police, placed into deportation proceedings and subjected to torture in immigration detention center. I created this webpage to document the torture after receiving credible death threats from authorities' agents. However, I was not killed and they continued torturing me with cold exposure and sleep deprivation for 2 months to make me accept deportation to Russia. Thanks to this webpage, I managed to stop the sleep deprivation torture by publishing names of those who participate in making noise. 
 
-Russian asylum seekers and those who refuse deportation face systematic torture inside South Korea's immigration detention system. This guide documents how torture is carried out — drugging, sleep deprivation, psychological warfare — and how to resist it.
-
-In South Korea, torture is not criminalized. You are alone with the system. It is important to know and talk about torture to be prepared for it.
-This guide will help you resist torture.
